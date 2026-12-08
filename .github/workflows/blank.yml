@@ -14,8 +14,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: gradle :app:assembleDebug --no-daemon
+            - run: gradle -p TytDfuCheck :app:assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: TytDfuCheck-apk
-          path: app/build/outputs/apk/debug/*.apk
+            path: TytDfuCheck/app/build/outputs/apk/debug/*.apk      
